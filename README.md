@@ -9,7 +9,11 @@
 - Centies sasniegt labāko rezultātu.
 
 ## Izmantotās tehnoloģijas
-Šeit norādītas programmas un programmēšanas valodas, ar kurām tika izveidota spēle.
+python
 
 ## Autors
-Skolas programmēšanas projekts.
+Georgs Gataviņš.
+
+## Licence
+
+Šis projekts izmanto MIT licenci. Tas nozīmē, ka citi cilvēki drīkst izmantot, kopēt un modificēt spēles kodu, ievērojot licences noteikumus.
