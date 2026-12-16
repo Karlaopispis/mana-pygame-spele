@@ -60,4 +60,4 @@ Georgs Gataviņš
 MIT License
 
 Copyright (c) 2026 Georgs Gataviņš
-Spēle tika veidot Ogres Valsts ģimnāzijas programmēšanas stundā un ir veidota, lai tikai spēlētu. šo nedrīkst izplatīt vai pārdot citiem, kā arī nevar nokopēt.
+Spēle tika veidot Ogres Valsts ģimnāzijas programmēšanas stundā un ir veidota, lai tikai spēlētu. Šo nedrīkst izplatīt vai pārdot citiem, kā arī nevar nokopēt.
